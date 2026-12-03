@@ -680,7 +680,8 @@ function App() {
               item.
             </p>
 
-            <form className="report-form" onSubmit={submitReport}>
+            {/* FIXED: added the form class */}
+            <form className="form report-form" onSubmit={submitReport}>
               <label>
                 Item name
                 <input
